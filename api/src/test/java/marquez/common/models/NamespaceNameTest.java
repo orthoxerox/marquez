@@ -25,7 +25,8 @@ public class NamespaceNameTest {
         "\u003D",
         "@",
         "abfss://something@.something-else.core.windows.net",
-        "databricks+connector://asdf-123456-7890.cloud.databricks.com"
+        "databricks+connector://asdf-123456-7890.cloud.databricks.com",
+        "postgres://host1:5432,host2:5432/dbname"
       })
   void testValidNamespaceName(String name) {
     assertThat(NamespaceName.of(name).getValue()).isEqualTo(name);
